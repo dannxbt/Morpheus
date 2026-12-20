@@ -27,7 +27,7 @@
   "dependencies": {
     "@xenova/transformers": "^2.6.2",
     "electron-squirrel-startup": "^1.0.0",
-    "langchain": "^0.0.170",
+    "langchain": "^1.6.13",
     "mammoth": "^1.13.1",
     "ml-distance": "^4.0.1",
     "nvm": "^0.0.4",
