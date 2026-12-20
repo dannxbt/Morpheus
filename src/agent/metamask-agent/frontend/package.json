@@ -19,7 +19,7 @@
     "core-js": "^3.8.3",
     "metamask": "^0.0.1-security",
     "qrcode": "^1.5.3",
-    "vue": "^3.2.13",
+    "vue": "^3.5.48",
     "web3": "^4.4.0"
   },
   "devDependencies": {
